@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_clock</name>
+    <element>mod_clock</element>
+    <author>MPC</author>
+    <creationDate>June 2025</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_CLOCK_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Clock</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_clock.ini</language>
+        <language tag="en-GB">language/en-GB/mod_clock.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="show_seconds"
+                    type="radio"
+                    label="MOD_CLOCK_SHOW_SECONDS_LABEL"
+                    default="1"
+                    class="btn-group btn-group-yesno"
+                >
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_social</name>
+    <element>mod_social</element>
+    <author>MPC</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_SOCIAL_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Social</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_social.ini</language>
+        <language tag="en-GB">language/en-GB/mod_social.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="twitter_url" type="url" label="MOD_SOCIAL_TWITTER_LABEL" default="https://twitter.com/" />
+                <field name="github_url" type="url" label="MOD_SOCIAL_GITHUB_LABEL" default="https://github.com/" />
+                <field name="linkedin_url" type="url" label="MOD_SOCIAL_LINKEDIN_LABEL" default="https://linkedin.com/" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

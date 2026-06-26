@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_quote</name>
+    <element>mod_quote</element>
+    <author>MPC</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_QUOTE_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Quote</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_quote.ini</language>
+        <language tag="en-GB">language/en-GB/mod_quote.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="show_author"
+                    type="radio"
+                    label="MOD_QUOTE_SHOW_AUTHOR_LABEL"
+                    default="1"
+                    class="btn-group btn-group-yesno"
+                >
+                    <option value="1">JYES</option>
+                    <option value="0">JNO</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

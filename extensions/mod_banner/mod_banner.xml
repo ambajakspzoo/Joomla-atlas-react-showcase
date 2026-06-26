@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_banner</name>
+    <element>mod_banner</element>
+    <author>MPC</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_BANNER_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Banner</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_banner.ini</language>
+        <language tag="en-GB">language/en-GB/mod_banner.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="banner_title"
+                    type="text"
+                    label="MOD_BANNER_TITLE_LABEL"
+                    default="Welcome to our site"
+                />
+                <field
+                    name="banner_text"
+                    type="textarea"
+                    label="MOD_BANNER_TEXT_LABEL"
+                    default="This banner is rendered by mod_banner."
+                    rows="3"
+                />
+                <field
+                    name="banner_style"
+                    type="list"
+                    label="MOD_BANNER_STYLE_LABEL"
+                    default="info"
+                >
+                    <option value="info">MOD_BANNER_STYLE_INFO</option>
+                    <option value="success">MOD_BANNER_STYLE_SUCCESS</option>
+                    <option value="warning">MOD_BANNER_STYLE_WARNING</option>
+                </field>
+            </fieldset>
+        </fields>
+    </config>
+</extension>

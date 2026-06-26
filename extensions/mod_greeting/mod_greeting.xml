@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_greeting</name>
+    <element>mod_greeting</element>
+    <author>MPC</author>
+    <creationDate>June 2025</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_GREETING_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Greeting</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_greeting.ini</language>
+        <language tag="en-GB">language/en-GB/mod_greeting.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field
+                    name="greeting_text"
+                    type="text"
+                    label="MOD_GREETING_TEXT_LABEL"
+                    default="Hello from mod_greeting!"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

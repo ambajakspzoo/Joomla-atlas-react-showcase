@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" client="site" method="upgrade">
+    <name>mod_contact</name>
+    <element>mod_contact</element>
+    <author>MPC</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>MOD_CONTACT_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Module\Contact</namespace>
+    <files>
+        <folder>services</folder>
+        <folder>src</folder>
+        <folder>tmpl</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/mod_contact.ini</language>
+        <language tag="en-GB">language/en-GB/mod_contact.sys.ini</language>
+    </languages>
+    <config>
+        <fields name="params">
+            <fieldset name="basic">
+                <field name="contact_name" type="text" label="MOD_CONTACT_NAME_LABEL" default="MPC Support" />
+                <field name="contact_email" type="email" label="MOD_CONTACT_EMAIL_LABEL" default="support@example.com" />
+                <field name="contact_phone" type="text" label="MOD_CONTACT_PHONE_LABEL" default="+1 555 0100" />
+            </fieldset>
+        </fields>
+    </config>
+</extension>

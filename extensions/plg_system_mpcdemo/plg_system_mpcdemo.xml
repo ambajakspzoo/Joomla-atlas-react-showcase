@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="system" method="upgrade">
+    <name>plg_system_mpcdemo</name>
+    <element>mpcdemo</element>
+    <author>MPC</author>
+    <creationDate>2025-06-25</creationDate>
+    <copyright>(C) 2025 MPC</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <version>1.0.0</version>
+    <description>PLG_SYSTEM_MPCDEMO_XML_DESCRIPTION</description>
+    <namespace path="src">Mpc\Plugin\System\Mpcdemo</namespace>
+    <files>
+        <folder plugin="mpcdemo">services</folder>
+        <folder>src</folder>
+    </files>
+    <languages>
+        <language tag="en-GB">language/en-GB/plg_system_mpcdemo.ini</language>
+        <language tag="en-GB">language/en-GB/plg_system_mpcdemo.sys.ini</language>
+    </languages>
+</extension>
